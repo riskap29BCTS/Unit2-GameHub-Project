@@ -1,0 +1,66 @@
+/* General CSS */
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+body{
+    font-family: 'Arial',sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+.container{
+    max-width: 1200px;
+    margin:0 auto;
+    padding:0 20px;
+}
+/* Header */
+.main-header{
+    background-color: #667eea;     
+    padding:20px 0;
+}   
+.main-header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items:center
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color:#ffffff;
+}
+.main-nav a{
+    color:#ffffff;
+    text-decoration: none;
+    margin-left:30px;
+}
+/* Hero Page */
+.hero {
+    background-color: #209999;
+    color: #ffffff;
+    padding: 100px 0;
+    text-align:center;   
+}
+.hero-title{
+    color:#ffffff;
+    padding:100px 0;
+    text-align: center;
+}
+.hero-subtitle{
+    font-size: 20px;
+    margin-bottom:30px;
+}
+/* Buttons */
+.btn{
+    padding:15px 30px;
+    font-size: 18px;
+    border-radius: 5px;
+    border:none;
+    cursor:pointer;
+}
+.btn-primary{
+    background-color: #e0aa6b;
+    color:#FFFFFFFF;
+}
+
+
